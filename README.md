@@ -22,7 +22,7 @@ The objective was to validate key application modules using functional test case
 | Passed | 19 |
 | Failed | 1 |
 | Pass Rate | 95% |
-| Test Coverage | 100% |
+| Modules represented | 4 |
 
 ## 📋 Test Artifacts
 
@@ -35,7 +35,7 @@ The objective was to validate key application modules using functional test case
 - Test Coverage Report
 - Test Evidence / Screenshots
 
-## 🐞 Defects
+## Coverage note\n\nThe 20 documented test cases cover the four listed modules. This is test-case scope coverage, not a measured percentage of all OrangeHRM functionality. The execution record reports 19 passed and 1 failed; rerun the cases before presenting those results as current.\n\n## 🐞 Defects
 
 One defect was identified during testing:
 
@@ -59,8 +59,8 @@ Testing was performed manually using:
 
 **Application:** OrangeHRM Demo  
 **Testing Type:** Manual Testing  
-**Browser:** Web browser  
-**Environment:** Demo environment
+**Browser:** Not recorded in the current execution sheet; update this field when the test environment is rerun.  
+**Environment:** Public OrangeHRM demo environment (may change independently of this test project)
 
 ## 📁 Project Structure
 
