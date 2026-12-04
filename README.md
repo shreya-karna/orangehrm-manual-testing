@@ -35,7 +35,11 @@ The objective was to validate key application modules using functional test case
 - Test Coverage Report
 - Test Evidence / Screenshots
 
-## Coverage note\n\nThe 20 documented test cases cover the four listed modules. This is test-case scope coverage, not a measured percentage of all OrangeHRM functionality. The execution record reports 19 passed and 1 failed; rerun the cases before presenting those results as current.\n\n## 🐞 Defects
+## Coverage note\n\nThe 20 documented test cases cover the four listed modules. This is test-case scope coverage, not a measured percentage of all OrangeHRM functionality. The execution record reports 19 passed and 1 failed; rerun the cases before presenting those results as current.\n\n## Workbook checks
+
+The workbook files are checked in GitHub Actions for file integrity, worksheet presence, and non-empty content. This structural check does not verify the correctness of every test step or execution result.
+
+## 🐞 Defects
 
 One defect was identified during testing:
 
